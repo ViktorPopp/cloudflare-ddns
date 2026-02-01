@@ -1,0 +1,9 @@
+[package]
+name = "cloudflare-ddns"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cloudflare = { version = "0.14.0", features = ["blocking"] }
+dotenvy = "0.15.7"
+reqwest = { version = "0.13.1", features = ["blocking"] }
